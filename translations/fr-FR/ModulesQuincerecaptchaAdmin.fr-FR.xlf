@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="fr-FR" datatype="plaintext" original="translations">
+    <body>
+
+      <trans-unit id="quince.recaptcha.nazwa">
+        <source>Quince reCAPTCHA</source>
+        <target>Quince reCAPTCHA</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.opis">
+        <source>Google reCAPTCHA on shop forms, on top of what the engine checks by itself.</source>
+        <target>Google reCAPTCHA sur les formulaires de la boutique, en plus des vérifications que le moteur effectue lui-même.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.odinstalowanie">
+        <source>Uninstall the module? Forms keep working, without the Google check.</source>
+        <target>Désinstaller le module ? Les formulaires continuent de fonctionner, sans la vérification Google.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.etykieta">
+        <source>reCAPTCHA</source>
+        <target>reCAPTCHA</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zapisano">
+        <source>Settings saved.</source>
+        <target>Paramètres enregistrés.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zapisz">
+        <source>Save changes</source>
+        <target>Enregistrer les modifications</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie">
+        <source>Google check on shop forms</source>
+        <target>Vérification Google sur les formulaires de la boutique</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.opis">
+        <source>Forms are guarded without it. This adds Google's judgement on top: it watches how the form was filled in and scores it.</source>
+        <target>Les formulaires sont protégés même sans elle. Elle ajoute l'appréciation de Google : celui-ci observe la manière dont le formulaire a été rempli et lui attribue un score.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.przelacznik">
+        <source>Ask Google about every submission</source>
+        <target>Interroger Google à chaque envoi</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.uwaga">
+        <source>Until the keys below are filled in, the shop behaves as if this were off.</source>
+        <target>Tant que les clés ci-dessous ne sont pas renseignées, la boutique se comporte comme si cette option était désactivée.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze">
+        <source>Keys from Google</source>
+        <target>Clés Google</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.opis">
+        <source>You get them at google.com/recaptcha after adding your shop domain. Pick reCAPTCHA v3. The kind without pictures to click.</source>
+        <target>Vous les obtenez sur google.com/recaptcha après avoir ajouté le domaine de votre boutique. Choisissez reCAPTCHA v3, la version sans images à cliquer.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.rodzaj">
+        <source>Which kind of key you have</source>
+        <target>Type de clé dont vous disposez</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.v3">
+        <source>reCAPTCHA v3</source>
+        <target>reCAPTCHA v3</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.enterprise">
+        <source>reCAPTCHA Enterprise</source>
+        <target>reCAPTCHA Enterprise</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.rodzaj.uwaga">
+        <source>Enterprise is the paid version run from Google Cloud. If you signed up on the free page, keep the first one.</source>
+        <target>Enterprise est la version payante gérée depuis Google Cloud. Si vous vous êtes inscrit sur la page gratuite, gardez la première option.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.witryny">
+        <source>Site key</source>
+        <target>Clé du site</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.witryny.uwaga">
+        <source>The public one. It goes into the shop pages.</source>
+        <target>La clé publique. Elle est intégrée aux pages de la boutique.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.tajny">
+        <source>Secret key</source>
+        <target>Clé secrète</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.tajny.uwaga">
+        <source>Never leaves your shop. Only the shop asks Google with it.</source>
+        <target>Ne quitte jamais votre boutique. Seule la boutique l'utilise pour interroger Google.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.zapisany">
+        <source>A key is saved. Leave empty to keep it.</source>
+        <target>Une clé est enregistrée. Laissez vide pour la conserver.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.api">
+        <source>Google Cloud API key</source>
+        <target>Clé API Google Cloud</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.projekt">
+        <source>Google Cloud project</source>
+        <target>Projet Google Cloud</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.projekt.uwaga">
+        <source>The project in which the site key was created.</source>
+        <target>Le projet dans lequel la clé du site a été créée.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog">
+        <source>How strict to be</source>
+        <target>Niveau de sévérité</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.opis">
+        <source>Google scores every submission from 0 (certainly a machine) to 1 (certainly a person). Below the score you set here, the shop refuses the submission.</source>
+        <target>Google attribue à chaque envoi un score de 0 (certainement une machine) à 1 (certainement une personne). En dessous du score que vous définissez ici, la boutique refuse l'envoi.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.pole">
+        <source>Refuse below</source>
+        <target>Refuser en dessous de</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.uwaga">
+        <source>0.5 is the setting Google suggests. Raise it when spam gets through, lower it when customers complain that the form refuses them.</source>
+        <target>0.5 est la valeur suggérée par Google. Augmentez-la si du spam passe, baissez-la si des clients se plaignent que le formulaire les refuse.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zly_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Jeton de sécurité non valide, veuillez réessayer.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

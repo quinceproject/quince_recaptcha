@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="lt-LT" datatype="plaintext" original="ModulesQuincerecaptchaShop">
+    <body>
+
+      <!-- Zapis o ochronie przy chronionym formularzu (notice.tpl). -->
+      <trans-unit id="quince.recaptcha.notice">
+        <source>This site is protected by reCAPTCHA and the Google %privacy% and %terms% apply.</source>
+        <target>Ši svetainė apsaugota reCAPTCHA, joje taikomos Google %privacy% ir %terms%.</target>
+      </trans-unit>
+      <trans-unit id="quince.recaptcha.privacy">
+        <source>Privacy Policy</source>
+        <target>Privatumo politika</target>
+      </trans-unit>
+      <trans-unit id="quince.recaptcha.terms">
+        <source>Terms of Service</source>
+        <target>Paslaugų teikimo sąlygos</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

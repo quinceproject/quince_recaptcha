@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="sk-SK" datatype="plaintext" original="translations">
+    <body>
+
+      <trans-unit id="quince.recaptcha.nazwa">
+        <source>Quince reCAPTCHA</source>
+        <target>Quince reCAPTCHA</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.opis">
+        <source>Google reCAPTCHA on shop forms, on top of what the engine checks by itself.</source>
+        <target>Google reCAPTCHA vo formulároch obchodu, navyše k tomu, čo engine kontroluje sám.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.odinstalowanie">
+        <source>Uninstall the module? Forms keep working, without the Google check.</source>
+        <target>Odinštalovať modul? Formuláre budú naďalej fungovať, bez kontroly Google.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.etykieta">
+        <source>reCAPTCHA</source>
+        <target>reCAPTCHA</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zapisano">
+        <source>Settings saved.</source>
+        <target>Nastavenia boli uložené.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zapisz">
+        <source>Save changes</source>
+        <target>Uložiť zmeny</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie">
+        <source>Google check on shop forms</source>
+        <target>Kontrola Google vo formulároch obchodu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.opis">
+        <source>Forms are guarded without it. This adds Google's judgement on top: it watches how the form was filled in and scores it.</source>
+        <target>Formuláre sú chránené aj bez nej. Toto pridáva navyše posúdenie od Google: sleduje, ako bol formulár vyplnený, a ohodnotí ho.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.przelacznik">
+        <source>Ask Google about every submission</source>
+        <target>Overovať každé odoslanie v Google</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.uwaga">
+        <source>Until the keys below are filled in, the shop behaves as if this were off.</source>
+        <target>Kým nie sú vyplnené kľúče nižšie, obchod sa správa, ako keby to bolo vypnuté.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze">
+        <source>Keys from Google</source>
+        <target>Kľúče od Google</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.opis">
+        <source>You get them at google.com/recaptcha after adding your shop domain. Pick reCAPTCHA v3. The kind without pictures to click.</source>
+        <target>Získate ich na google.com/recaptcha po pridaní domény obchodu. Vyberte reCAPTCHA v3. Druh bez obrázkov na klikanie.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.rodzaj">
+        <source>Which kind of key you have</source>
+        <target>Aký druh kľúča máte</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.v3">
+        <source>reCAPTCHA v3</source>
+        <target>reCAPTCHA v3</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.enterprise">
+        <source>reCAPTCHA Enterprise</source>
+        <target>reCAPTCHA Enterprise</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.rodzaj.uwaga">
+        <source>Enterprise is the paid version run from Google Cloud. If you signed up on the free page, keep the first one.</source>
+        <target>Enterprise je platená verzia spravovaná cez Google Cloud. Ak ste sa registrovali na bezplatnej stránke, ponechajte prvú možnosť.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.witryny">
+        <source>Site key</source>
+        <target>Kľúč webu</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.witryny.uwaga">
+        <source>The public one. It goes into the shop pages.</source>
+        <target>Verejný kľúč. Vkladá sa do stránok obchodu.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.tajny">
+        <source>Secret key</source>
+        <target>Tajný kľúč</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.tajny.uwaga">
+        <source>Never leaves your shop. Only the shop asks Google with it.</source>
+        <target>Nikdy neopustí váš obchod. Používa ho iba obchod pri dotaze na Google.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.zapisany">
+        <source>A key is saved. Leave empty to keep it.</source>
+        <target>Kľúč je uložený. Ak ho chcete ponechať, nechajte pole prázdne.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.api">
+        <source>Google Cloud API key</source>
+        <target>Kľúč API Google Cloud</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.projekt">
+        <source>Google Cloud project</source>
+        <target>Projekt Google Cloud</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.projekt.uwaga">
+        <source>The project in which the site key was created.</source>
+        <target>Projekt, v ktorom bol vytvorený kľúč webu.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog">
+        <source>How strict to be</source>
+        <target>Ako prísne posudzovať</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.opis">
+        <source>Google scores every submission from 0 (certainly a machine) to 1 (certainly a person). Below the score you set here, the shop refuses the submission.</source>
+        <target>Google ohodnotí každé odoslanie od 0 (určite stroj) po 1 (určite človek). Pod hodnotou, ktorú tu nastavíte, obchod odoslanie odmietne.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.pole">
+        <source>Refuse below</source>
+        <target>Odmietnuť pod</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.uwaga">
+        <source>0.5 is the setting Google suggests. Raise it when spam gets through, lower it when customers complain that the form refuses them.</source>
+        <target>0.5 je nastavenie, ktoré odporúča Google. Zvýšte ho, keď prechádza spam, znížte ho, keď sa zákazníci sťažujú, že ich formulár odmieta.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zly_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Neplatný bezpečnostný token, skúste to znova.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>
