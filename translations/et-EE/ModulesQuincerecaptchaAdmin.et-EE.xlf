@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+  <file source-language="en-US" target-language="et-EE" datatype="plaintext" original="translations">
+    <body>
+
+      <trans-unit id="quince.recaptcha.nazwa">
+        <source>Quince reCAPTCHA</source>
+        <target>Quince reCAPTCHA</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.opis">
+        <source>Google reCAPTCHA on shop forms, on top of what the engine checks by itself.</source>
+        <target>Google reCAPTCHA poe vormidel lisaks sellele, mida mootor ise kontrollib.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.odinstalowanie">
+        <source>Uninstall the module? Forms keep working, without the Google check.</source>
+        <target>Kas eemaldada moodul? Vormid töötavad edasi, ilma Google'i kontrollita.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.etykieta">
+        <source>reCAPTCHA</source>
+        <target>reCAPTCHA</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zapisano">
+        <source>Settings saved.</source>
+        <target>Seaded salvestatud.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zapisz">
+        <source>Save changes</source>
+        <target>Salvesta muudatused</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie">
+        <source>Google check on shop forms</source>
+        <target>Google'i kontroll poe vormidel</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.opis">
+        <source>Forms are guarded without it. This adds Google's judgement on top: it watches how the form was filled in and scores it.</source>
+        <target>Vormid on kaitstud ka ilma selleta. See lisab Google'i hinnangu: see jälgib, kuidas vorm täideti, ja annab sellele hinde.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.przelacznik">
+        <source>Ask Google about every submission</source>
+        <target>Küsi Google'ilt iga saatmise kohta</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.wlaczenie.uwaga">
+        <source>Until the keys below are filled in, the shop behaves as if this were off.</source>
+        <target>Kuni allolevad võtmed pole täidetud, käitub pood nii, nagu see oleks välja lülitatud.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze">
+        <source>Keys from Google</source>
+        <target>Google'i võtmed</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.opis">
+        <source>You get them at google.com/recaptcha after adding your shop domain. Pick reCAPTCHA v3. The kind without pictures to click.</source>
+        <target>Saate need aadressil google.com/recaptcha pärast oma poe domeeni lisamist. Valige reCAPTCHA v3. See on piltideta variant, kus midagi klõpsata ei tule.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.rodzaj">
+        <source>Which kind of key you have</source>
+        <target>Millist tüüpi võti Teil on</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.v3">
+        <source>reCAPTCHA v3</source>
+        <target>reCAPTCHA v3</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.enterprise">
+        <source>reCAPTCHA Enterprise</source>
+        <target>reCAPTCHA Enterprise</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.rodzaj.uwaga">
+        <source>Enterprise is the paid version run from Google Cloud. If you signed up on the free page, keep the first one.</source>
+        <target>Enterprise on Google Cloudis hallatav tasuline versioon. Kui registreerusite tasuta lehel, jätke valituks esimene.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.witryny">
+        <source>Site key</source>
+        <target>Saidi võti</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.witryny.uwaga">
+        <source>The public one. It goes into the shop pages.</source>
+        <target>Avalik võti. See lisatakse poe lehtedele.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.tajny">
+        <source>Secret key</source>
+        <target>Salajane võti</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.tajny.uwaga">
+        <source>Never leaves your shop. Only the shop asks Google with it.</source>
+        <target>Ei lahku kunagi Teie poest. Ainult pood kasutab seda Google'i poole pöördumiseks.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.zapisany">
+        <source>A key is saved. Leave empty to keep it.</source>
+        <target>Võti on salvestatud. Selle säilitamiseks jätke väli tühjaks.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.api">
+        <source>Google Cloud API key</source>
+        <target>Google Cloudi API-võti</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.projekt">
+        <source>Google Cloud project</source>
+        <target>Google Cloudi projekt</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.klucze.projekt.uwaga">
+        <source>The project in which the site key was created.</source>
+        <target>Projekt, milles saidi võti loodi.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog">
+        <source>How strict to be</source>
+        <target>Kui range olla</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.opis">
+        <source>Google scores every submission from 0 (certainly a machine) to 1 (certainly a person). Below the score you set here, the shop refuses the submission.</source>
+        <target>Google hindab iga saatmist vahemikus 0 (kindlasti masin) kuni 1 (kindlasti inimene). Kui hinne on siin määratust madalam, lükkab pood saatmise tagasi.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.pole">
+        <source>Refuse below</source>
+        <target>Lükka tagasi, kui hinne on alla</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.prog.uwaga">
+        <source>0.5 is the setting Google suggests. Raise it when spam gets through, lower it when customers complain that the form refuses them.</source>
+        <target>0,5 on Google'i soovitatud väärtus. Tõstke seda, kui rämpspost pääseb läbi, langetage, kui kliendid kurdavad, et vorm lükkab nad tagasi.</target>
+      </trans-unit>
+
+      <trans-unit id="quince.recaptcha.zly_token">
+        <source>Invalid security token, please try again.</source>
+        <target>Vigane turvamärgis, palun proovige uuesti.</target>
+      </trans-unit>
+
+    </body>
+  </file>
+</xliff>

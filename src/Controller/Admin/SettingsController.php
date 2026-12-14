@@ -51,7 +51,7 @@ class SettingsController extends QuinceController
             'settings' => $ustawienia,
             'secretsSet' => $sekrety,
             'ready' => $this->settings->isReady(),
-            'layoutTitle' => 'reCAPTCHA',
+            'layoutTitle' => $this->trans('reCAPTCHA', 'Modules.Quincerecaptcha.Admin'),
             'layoutTitleDomain' => 'Modules.Quincerecaptcha.Admin',
             'quinceRoute' => 'quince_recaptcha',
         ]);
